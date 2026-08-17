@@ -1,0 +1,887 @@
+method	0
+layer	0
+sensor	0
+surface	0
+patient	1
+device	1
+detecting	0
+substrate	0
+electrode	0
+analyte	1
+system	2
+sample	1
+glucose	0
+protein	1
+solution	0
+material	0
+graphene	0
+antibody	1
+binding	1
+nanoparticles	1
+concentration	0
+electrodes	0
+polymer	0
+cell	1
+working electrode	0
+chemistry	0
+amino acid	1
+dna	1
+biosensor	0
+complex	1
+nucleic acid	3
+data	2
+probe	3
+peptide	1
+receptor	1
+metal	0
+apparatus	6
+membrane	0
+film	3
+component	3
+reference electrode	0
+nutritional substance	2
+polymers	0
+compound	2
+array	6
+blood	0
+nanopore	5
+coating	0
+liquid	0
+tumor	1
+aptamer	1
+cancer	6
+unit	2
+glucose oxidase	0
+glucose sensor	0
+image	1
+fluid	1
+polynucleotide	5
+rna	1
+biological	7
+carbon nanotubes	0
+peptides	1
+mixture	0
+target molecule	1
+combinations	1
+substances	2
+nickel	0
+sensitivity	0
+graphene oxide	7
+antibodies	3
+functionalized	1
+platinum	0
+contacting	5
+circuit	6
+transistor	3
+ligand	1
+proteins	3
+binding member	1
+high sensitivity	0
+biological sample	3
+glucose concentration	0
+conditioning	2
+analytes	3
+catheter	7
+semiconductor	6
+moiety	3
+layers	6
+stimulation	6
+thickness	0
+electrochemical sensor	0
+wavelength	1
+ultrasound	1
+bind	1
+covalently	7
+graphene layer	0
+interface	6
+housing	7
+oligonucleotide	1
+reagent	0
+controller	2
+counter electrode	0
+linker	1
+carbon nanotube	3
+oxidase	0
+chamber	2
+titanium	0
+fluorescence	1
+quantum	1
+saliva	0
+interaction	3
+organoleptic	2
+diseases	3
+hydrophobic	0
+surfactant	0
+shaped bodies	0
+source electrode	5
+glucose-sensing electrode	0
+sugar	3
+target analyte	5
+nanostructure	4
+drain electrode	5
+biomarkers	1
+composite material	0
+serum	5
+blood glucose	1
+polyethylene glycol	1
+location	2
+distal end	7
+derivative	1
+sweat	0
+fet	3
+nerve	6
+display	2
+cavity	2
+catalyst	3
+electrochemical	3
+modification	5
+amino acid sequence	1
+quantum dot	1
+carrier	0
+conducting	1
+analyte sensor	0
+filter	1
+conductive layer	0
+reservoir	6
+response data	2
+module	2
+three-dimensional interconnected network	0
+functional group	4
+identifying	2
+electrolyte ion-blocking layer	0
+nanopores	5
+measurements	1
+glassy carbon electrode	0
+polypeptide	5
+positions	1
+ions	3
+chemical sensor	7
+pore	5
+parameters	6
+gate electrode	5
+diabetes	1
+laser	1
+eye	1
+performance	0
+polyethylene	0
+deionized water	0
+nucleotides	1
+solid support	5
+hydrogel	5
+piezoelectric	3
+enzymes	1
+gip agonist peptide	1
+conductive material	5
+mixed solution	0
+capture reagent	1
+polymerase	6
+aqueous solution	0
+connector	1
+thin film	3
+room temperature	0
+diagnosing	3
+nucleotide	1
+container	2
+electrolyte	7
+probe molecule	3
+graphene film	0
+sensor unit	6
+assembly	7
+sensing electrode	0
+human body	1
+flexible substrate	0
+database	2
+translocating	1
+carbohydrate	3
+expression	4
+blood sample	1
+activation	5
+closed state	1
+sensor module	1
+bistable molecular sensor	1
+polydimethylsiloxane	6
+monoclonal antibody	4
+sensor device	5
+inlet	7
+conductive polymer	0
+cobalt	0
+polyurethane	0
+glucose oxidation	0
+assay	1
+cholesterol	5
+capture molecule	1
+contact lens	5
+structures	6
+identification	1
+biopolymer	3
+reduced graphene oxide	0
+nanotube	3
+channels	5
+stimulus	4
+nanoporous layer	0
+alzheimer 's disease	1
+electrical signal	5
+polyethylene terephthalate	0
+janus droplets	1
+nanosensor	5
+electric current	0
+recognition site	1
+body fluid	0
+extension	1
+breast cancer	1
+maltose	5
+wires	3
+medium	3
+charged molecule	1
+creatinine	0
+tumor cells	1
+conductivity	4
+amplification	1
+biofluid	5
+electrical communication	2
+illumination	0
+nanoporous metal layer	0
+transducer	6
+polymer coating	5
+nanowire	3
+storing	2
+light source	1
+extended sequence	1
+antigen-binding fragment	1
+chitosan	0
+glucagon antagonist peptide	1
+inhibitor	1
+autoimmune	1
+carbon quantum dot	1
+spaces	0
+palladium	0
+noble metal	4
+inserted	7
+vivo	5
+blood glucose level	4
+hydrogen peroxide	0
+microfluidic	1
+target material	4
+biomolecules	5
+albumin	0
+external stimulus	1
+glucagon	1
+silicon nitride	3
+electrical property	1
+metal nanoparticles	7
+glucose dehydrogenase	0
+receiver	2
+nanomaterial	5
+real time	6
+reader	2
+image sensor	5
+capacitance	1
+spacer	3
+sensor element	7
+metal oxide	0
+specific binding	1
+indicative	6
+cadmium	3
+multiple sclerosis	7
+non-enzymatic glucose sensor	0
+bacteria	3
+lumen	6
+binding moiety	1
+cartridge	1
+dielectric layer	0
+biological material	1
+field effect transistor	3
+instrument	5
+parkinson 's disease	1
+ultrapure water	0
+article	3
+fluid communication	7
+inflammatory	5
+buffer solution	5
+fluids	7
+administration	5
+gold nanoparticles	5
+substrates	6
+three dimensional image	1
+sensor mounting	1
+conductive membrane	6
+manganese content	1
+toilet seat	4
+spring structure	7
+transducer assembly	0
+ultrasound transducer element	2
+nano-cone structure polypyrrole	0
+carbon particle	0
+enzyme solution	0
+temperature difference	2
+carbon nanowalls-based breath sensor	0
+sol-gel silicon film	4
+lithium ion battery	2
+body sensor network	2
+elastic container	0
+cervical cancer	1
+metal hydroxide quantum dots	0
+filamentous bacteriophage	1
+two dimensional image	1
+liquid tanks	0
+middle line	1
+wrist band	1
+plasmonic metal	1
+main body	2
+carbon nanotube sample	0
+distant metastasis	1
+polyaromatic molecule	1
+flexible nerve probe	6
+probe layer	1
+body lumen	2
+exhaled breadth	0
+fresh foods	0
+sinus	7
+test object	1
+stretchable electronics	6
+organic starting material	0
+integrated circuit module	1
+temperature sensing module	1
+sensor main body	0
+lossy mode resonance	0
+complementary polynucleotide	1
+local coil matrix	4
+botulinum toxin	1
+fluidic passage	5
+electrode contact	0
+resonator pattern	7
+incontinence	2
+continuous analyte sensor	0
+aqueous sample	0
+polymer scaffold	1
+electromagnetic waves	2
+image elements	1
+transducer layer	1
+triangular carbon quantum dot	0
+measurement element	2
+nano-electromechanical systems device	6
+sugar reactive moiety	1
+glucose sensor modified electrode	0
+thermochromic material	1
+heat dissipation	7
+block electrodes	1
+arsenic	3
+crystal structure	2
+arrayed glucose-sensing device	0
+photoconductor layer	2
+sensitive film	0
+uncompensated resistances	0
+bottom body	2
+metallic foil	7
+detection material	0
+inflatable bag	7
+air pump	7
+microwire body	7
+liquid membrane	0
+glycerol gel electrolyte	0
+motive force supply	1
+porous metal film	0
+enzyme sensor	0
+respiration	3
+molecular species	6
+photoelectrochemical glucose oxidase sensor	0
+fluorescent species	0
+graphene oxide-based enzyme-free glucose sensor	0
+kidney disease	0
+nasopharyngeal carcinoma	1
+inner wall	6
+pyroelectric layers	0
+nanocomposite	4
+magnetic pole main body	1
+collar	1
+intelligent control	0
+diol	1
+heat sensitive function module	6
+imaging sequence	1
+available area	5
+balloon assembly	7
+hemorrhage	7
+ultrasound transducer	2
+oxide film	0
+noise values	1
+alignment device	1
+health index	2
+ghrelin	1
+wearing terminal	1
+reference cell	1
+filament	0
+graphene oxide layer	0
+genotype	1
+nanopore pillars	0
+activin receptor-like kinase	4
+discrete operative device	6
+aldehyde-functionalized	3
+silicon nanoscale wire	3
+light receiving unit	0
+light emitting unit	0
+gold nanoparticles based glucose sensor	0
+composite layer	0
+particulate	0
+warm sensation	1
+electro-active polymer actuators	7
+semiconductor quantum dot	0
+functionalized sensing area	1
+graphene carbon fiber substrate based ultrasensitive glucose sensor	0
+transparent thin film	1
+infrared ray	1
+transparent ultrasonic sensor	4
+matching unit	4
+biosensor dock	1
+magnetic labels	0
+sensing analog component	6
+source-drain electrode	0
+donor fluorophore	1
+fluorescent entity	1
+nanopipette	1
+ablation electrode	7
+porous structure	0
+graphene composite glucose sensing material	0
+carbazole-based fluorophores	1
+nano-scale bio-composite	0
+predictive rule	1
+alcohol-induced	1
+chiral inverted graphene liquid crystal material	0
+sodium alginate	0
+test material	1
+stressed substrate	0
+backplane	0
+shirt	0
+electrode portion	0
+ethanol-responsive active area	0
+microcystin	0
+molecular shape	1
+nano-scale electronic element	1
+substrate specificity	0
+glucose sensor electrode	0
+graphene based paste	0
+adaptive conditioning	2
+environmental gate	7
+bacteria-containing sample	1
+porous carbon network	0
+food allergen	0
+plates	0
+protrusions	7
+main head	2
+implantable flexible biosensor	7
+expandable element	7
+flexible circuit assembly	7
+enzyme-free glucose electrochemical sensing nano composite material	0
+three-dimensional shape data signal	0
+sample carrier	0
+bifunctional composition	0
+detection element	0
+support structure	1
+carboxyl	1
+flexibility	7
+glucose level	3
+control unit	1
+surface area	6
+compositions	0
+neurodegenerative disease	3
+economical	5
+molecular weight	1
+selectivity	0
+ammonia	0
+polymeric	5
+optical sensor	5
+silicon dioxide	0
+carbon dioxide	7
+environment	2
+dispersion	0
+zinc oxide	0
+base material	0
+hydrochloric acid	0
+carbon black	5
+biocompatibility	0
+wearable device	1
+polyvinylpyrrolidone	0
+sensor data	2
+electricity	1
+binder	0
+semiconductor material	3
+molybdenum disulfide	5
+recognition	1
+cathode	0
+sensor array	3
+maintained	4
+power supply	4
+inflammation	1
+cost-effective	5
+low cost	0
+ethylene glycol	0
+trace	5
+indium tin oxide	0
+self-assembled monolayer	3
+breathing	3
+x-ray	1
+mammal	3
+vitro	1
+microchannel	3
+monolayer	3
+transmitter	2
+metal layer	3
+glucose detection	0
+continuous glucose	7
+tissues	7
+power source	3
+gases	1
+spectroscopy	5
+drugs	3
+bath	0
+urea	0
+glycoprotein	5
+conductive carbon	4
+efficient manner	1
+body portion	1
+magnesium	3
+tears	5
+organic polymer	5
+conductive particles	0
+coil	7
+chromium	0
+carbon material	0
+dopamine	4
+amine group	1
+antibody fragment	3
+wearing	4
+hormone	4
+electric field	5
+aesthetic	2
+therapeutic agent	1
+situ	0
+tomography	1
+chemotherapy	1
+control system	2
+efficacy	1
+transistors	3
+graphene sheet	5
+carbon atoms	0
+organic material	3
+polymethyl methacrylate	5
+plasmon resonance	5
+pulses	7
+biocompatible	7
+microfluidic device	1
+healthcare	5
+spectrum	1
+detection device	3
+lung cancer	1
+local storage	2
+metal ions	3
+storage	2
+ovarian cancer	1
+electromagnetic radiation	1
+wirelessly	7
+centrifugation	0
+resolution	4
+exosomes	7
+growth factor	1
+cnt	4
+acetone	0
+multi-walled carbon nanotubes	3
+pharmaceutical	5
+minimized	2
+glucose sensing	0
+lens	4
+immunoglobulin	1
+detectors	3
+support layer	4
+ultrasonically	0
+fabrication	0
+monitors	1
+ferrocene	4
+pressure sensor	7
+horseradish peroxidase	0
+conditioning protocols	2
+bio-sensing	0
+dyes	2
+imaging system	7
+target cell	1
+aluminum oxide	3
+extraction	1
+magnetic field	0
+temperature sensor	5
+silicon substrate	3
+chemical vapor deposition	3
+amino group	1
+disorders	1
+sensing element	3
+biological molecule	5
+scattering	7
+effective manner	2
+cerebrospinal fluid	5
+active material	0
+fluorophore	1
+polyvinyl alcohol	5
+atmosphere	3
+elastomer	6
+amplifier	3
+electrolyte solution	0
+thermoplastic	0
+heating element	7
+photodiode	3
+biological sensor	3
+ammonium	0
+camera	7
+penetrating	1
+steroid	4
+connections	0
+ascorbic acid	0
+alumina	3
+prostate cancer	1
+atoms	1
+light detector	3
+carbon fiber	0
+optical signal	0
+entity	3
+conjunction	7
+aesthetic values	2
+tungsten	0
+depression	5
+small molecules	7
+electronic device	0
+excitation light	1
+portable device	5
+dextran	1
+pump	0
+blood pressure	7
+implant	1
+colorectal cancer	1
+medication	1
+analyte concentration	2
+organism	3
+carbon nanofibers	0
+reaction entity	3
+binding molecule	1
+magnetic nanoparticle	0
+clusters	3
+starch	0
+precipitate	0
+organic solvent	0
+displacement	6
+bias voltage	0
+silver nanoparticles	0
+functionalization	5
+transformation	2
+preservation	2
+polymer material	7
+molar ratio	0
+silver nanowire	4
+cytokine	4
+microparticles	1
+esthetic values	2
+enhanced sensitivity	0
+cost-effective manner	0
+rapid detection	7
+dielectric	7
+hiv	7
+dielectric material	5
+copper oxide	0
+electrical conductivity	6
+oligosaccharide	1
+sepsis	1
+excitation	4
+lymphoma	1
+monosaccharide	4
+toxins	1
+body part	1
+gas sensor	2
+interstitial fluid	0
+esthetic	2
+internal temperature	2
+bicarbonate	5
+gastrointestinal	1
+subunit	1
+central nervous system	1
+shaped spaces	0
+reagents	1
+proximal end	7
+pancreatic cancer	1
+silver chloride	3
+cytotoxic	1
+dispensing	0
+stretchable substrate	6
+gadolinium	1
+organic compound	7
+electrical contact	1
+human patient	1
+liposomes	1
+conductive substrate	0
+cardiovascular disease	1
+prevention	2
+foam	0
+hypertension	7
+immune response	1
+cofactor	5
+aldehyde	3
+citric acid	0
+health condition	1
+data processing	2
+pharmaceutical composition	1
+epitope	1
+semiconductor substrate	0
+lymph	3
+processing unit	7
+protective layer	6
+metal film	0
+schizophrenia	1
+gallium	3
+drug delivery	0
+capabilities	2
+enhancement	1
+low power	1
+lactose	5
+energy source	1
+calibration	5
+electrode array	1
+asthma	1
+lipid bilayer	4
+potential difference	0
+chemicals	5
+sodium chloride	0
+binding protein	1
+wrist	1
+mediator	4
+silicon nanowires	3
+silk fibroin	0
+chemical sensing	0
+adsorption	5
+water-soluble	0
+bladder cancer	1
+molar	0
+complications	1
+hybridization	1
+two-dimensional material	0
+capacitive sensor	7
+reducing agent	0
+accurate manner	7
+technologies	7
+biocompatible polymer	1
+bulk material	4
+diluting	0
+reproducibility	0
+photoresist	3
+medicament	1
+medical imaging	2
+composites	7
+avidin	1
+brain injury	1
+conjugate	1
+electrons	0
+dendrimers	0
+semiconducting	4
+dynamic conditioning system	2
+transparent substrate	0
+covalent bond	0
+detection limit	4
+anion	1
+doped silicon	0
+sensing film	1
+substrate layer	0
+soaking	0
+weight ratio	4
+cortisol	5
+silver nitrate	0
+actuator	2
+colloid composition	0
+accurate detection	6
+beaker	0
+thermal energy	1
+diameters	3
+oxide layer	3
+gastric cancer	1
+exterior	7
+repeatability	6
+high stability	5
+membrane coating	2
+device production steps	2
+production efficiency	2
+easier mounting	2
+sensor handling	2
+wearable unit	2
+significant overall improvement	2
+testing equipment	2
+transcutaneous analyte	2
+exercise respiratory muscles	1
+electrical transduction element	5
+computerized apparatus	2
+local electrical potential measurement	5
+artificial ventilation	1
+biological material sensing region	0
+nanopore sensor	5
+nanoparticle cluster	0
+remote facility	2
+cephalic vein	1
+estimated unmodelled errors	2
+stimulation lead	1
+signal attenuation	5
+self-heating biosensor	0
+accurate sensing	0
+light outputted	0
+impedance signal	1
+vivo detection	2
+brachial vein	1
+enabling communication	2
+pump apparatus	2
+bioprobes	0
+data interface	2
+auto-dispense mode	2
+error correction operational model	2
+fluidic solution	5
+barotrauma	1
+energy emitter	1
+medicant delivery device	2
+waveguide unit	0
+nanopore set	5
+error identification	2
+biomaterial sensing region	0
+jugular vein	1
+cardiophrenic vein	1
+membrane application	2
+axillary vein	1
+electrical potential local	5
+pump error correction	2
+fluidic connection	5
+computer programs	2
+storage apparatus	2
+nanopore resistance	5
+transcutaneous analyte sensor	2
+sensor electronics	2
+chance	6
+data communication	2
+electrochemical method	0
+patient comfort	1
+healthcare community	0
+facilities	2
+nucleosides	5
+single electron transistor	3
+processing apparatus	2
+dispensed colloid composition	0
+energizing	0
+superior vena cava	1
+broadband light source	0
+received data	2
+pre-connected sensor construction	2
+lung gas parameter	1
+sensor apparatus	2
+miniaturization	1
+sensor carrier	2
+multiple electrodes	1
+physiological parameter	2
+easy operation	0
+implantable pump	0
+external respiratory support	1
+cannula	7
+enzyme specific	0
+liquid composition	0
+lungs	1
+muscles	1
+spectrometer	2
+incident light	0
+electric potential	0
+sensing layer	0
