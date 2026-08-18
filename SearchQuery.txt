@@ -1,0 +1,3 @@
+TS=(sensor* or transducer* or (sensing same (element* or devic* or unit* or organ* or apparatus* or system*)) or (sense same organ*) or Photosensor* or microsensor* or chemosensor* or multisensory* or hypersensor*) AND TS=(graphene*)
+Database=Cderwent,Ederwent,Mderwent
+Timespan=2003—2022
